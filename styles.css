@@ -1,0 +1,160 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@600&family=Young+Serif&display=swap");
+.young-serif-regular {
+  font-family: "poppins";
+  font-weight: 600;
+  font-style: normal;
+}
+.nav-link {
+  font-weight: bold;
+}
+/* section 1 css begins */
+.firstsec {
+  margin: 5px;
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+.question {
+  width: 50%;
+  height: 128px;
+  padding: 5px;
+  line-height: 64px;
+  letter-spacing: -3%;
+}
+.questh {
+  padding: 10px;
+}
+.questp {
+  padding: 5px;
+  /* font-size: medium; */
+  font-weight: bold;
+  opacity: 0.5;
+}
+.address {
+  display: flex;
+  justify-content: space-around;
+  width: 50%;
+  height: 106px;
+  margin: 5px;
+  /* padding: 10px; */
+}
+.locfive {
+  padding: 5px;
+  /* font-size: 18px; */
+  font-weight: bold;
+}
+.confive {
+  padding: 5px;
+  font-weight: bold;
+  /* font-size: 18px; */
+}
+/* section 1 css ends */
+/* section 2 css begins */
+.sectiontwo {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  justify-content: space-around;
+  width: 1280px;
+  height: 456px;
+  gap: 55px;
+  padding: 5px;
+  margin-bottom: 20px;
+}
+.form-container {
+  width: 620px;
+  height: 456px;
+  margin: 5px;
+  padding-top: 50px;
+  /* position: absolute; */
+  /* top: 422px;
+  left: 320px;
+  opacity: 1; */
+}
+
+.form-container input::placeholder,
+.form-container textarea::placeholder {
+  color: #9c9c9c;
+  /* background-color: #d2daed2b; */
+}
+.form-container textarea {
+  width: 605px;
+  height: 160px;
+  margin-bottom: 10px;
+  border-radius: 12px;
+  background-color: #d2daed2b;
+}
+
+.form-container input {
+  border-radius: 12px;
+  /* display: block: 10px;*/
+  width: 605px;
+  height: 54px;
+  margin-bottom: 10px;
+  border-radius: 12px;
+  background-color: #d2daed2b;
+}
+.submit {
+  background-color: #f58a07;
+  color: white;
+  width: 119px;
+  height: 54px;
+  border-radius: 31px;
+  margin-bottom: 10px;
+}
+.mapimg {
+  width: 620px;
+  height: 370px;
+}
+/* section 2 css ends */
+/* footer section begins */
+.footer-container {
+  width: 100%;
+  background-color: #063255;
+  color: white;
+  padding: 40px 20px;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+.footer-section {
+  flex: 1;
+  margin: 20px;
+}
+
+.footer-brand {
+  margin-bottom: 20px;
+}
+
+.footer-title {
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+.social-icons img {
+  margin: 0 8px;
+}
+
+.newsletter input {
+  border-radius: 25px;
+  margin-bottom: 8px;
+  padding: 10px;
+  width: 100%;
+}
+
+.newsletter button {
+  border-radius: 25px;
+  background-color: #f58a07;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+}
+
+.newsletter button a {
+  color: white;
+  text-decoration: none;
+}
